@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PPPK.Medical.Console")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0bae2f61278b35d09b291badcc3eb49b495e855")]
 [assembly: System.Reflection.AssemblyProductAttribute("PPPK.Medical.Console")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PPPK.Medical.Console")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
