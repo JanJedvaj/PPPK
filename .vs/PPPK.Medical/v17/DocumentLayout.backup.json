@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\pppk-projekt-janjedvaj\\pppk.medical\\pppk.medical.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|solutionrelative:pppk.medical.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\pppk-projekt-janjedvaj\\pppk.medical\\pppk.medical.console\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|solutionrelative:pppk.medical.console\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\pppk-projekt-janjedvaj\\pppk.medical\\pppk.medical.console\\data\\medicaldbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|solutionrelative:pppk.medical.console\\data\\medicaldbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\pppk-projekt-janjedvaj\\pppk.medical\\pppk.medical.console\\data\\medicaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|solutionrelative:pppk.medical.console\\data\\medicaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\pppk-projekt-janjedvaj\\pppk.medical\\pppk.medical.console\\migrations\\medicaldbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|solutionrelative:pppk.medical.console\\migrations\\medicaldbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\pppk-projekt-janjedvaj\\pppk.medical\\pppk.medical.console\\migrations\\20260201194339_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55DE7646-675A-475B-9E5A-85C0EACD843E}|PPPK.Medical.Console\\PPPK.Medical.Console.csproj|solutionrelative:pppk.medical.console\\migrations\\20260201194339_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-10T16:57:27.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Program.cs",
+              "RelativeDocumentMoniker": "PPPK.Medical.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Program.cs",
+              "RelativeToolTip": "PPPK.Medical.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:16:24.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MedicalDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Data\\MedicalDbContext.cs",
+              "RelativeDocumentMoniker": "PPPK.Medical.Console\\Data\\MedicalDbContext.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Data\\MedicalDbContext.cs",
+              "RelativeToolTip": "PPPK.Medical.Console\\Data\\MedicalDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:13:50.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicalDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Data\\MedicalDbContextFactory.cs",
+              "RelativeDocumentMoniker": "PPPK.Medical.Console\\Data\\MedicalDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Data\\MedicalDbContextFactory.cs",
+              "RelativeToolTip": "PPPK.Medical.Console\\Data\\MedicalDbContextFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:13:57.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\appsettings.json",
+              "RelativeDocumentMoniker": "PPPK.Medical.Console\\appsettings.json",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\appsettings.json",
+              "RelativeToolTip": "PPPK.Medical.Console\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T15:43:37.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260201194339_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Migrations\\20260201194339_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PPPK.Medical.Console\\Migrations\\20260201194339_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Migrations\\20260201194339_InitialCreate.cs",
+              "RelativeToolTip": "PPPK.Medical.Console\\Migrations\\20260201194339_InitialCreate.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAA3wPIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T17:12:46.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicalDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Migrations\\MedicalDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PPPK.Medical.Console\\Migrations\\MedicalDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\PPPK-Projekt-JanJedvaj\\PPPK.Medical\\PPPK.Medical.Console\\Migrations\\MedicalDbContextModelSnapshot.cs",
+              "RelativeToolTip": "PPPK.Medical.Console\\Migrations\\MedicalDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAkwFEBAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T17:12:51.519Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

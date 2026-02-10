@@ -10,7 +10,7 @@ services:
       POSTGRES_USER: medical_user
       POSTGRES_PASSWORD: medical_pass
     ports:
-      - "5432:5432"
+      - "5433:5432"
     volumes:
       - medical_pg_data:/var/lib/postgresql/data
 
